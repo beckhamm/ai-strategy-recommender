@@ -1,0 +1,132 @@
+{
+  "n_assessments": 6000,
+  "test_size": 1500,
+  "class_share": {
+    "Foundations first": 0.374,
+    "Automation & analytics": 0.385,
+    "Buy vendor AI": 0.147,
+    "Partner pilot": 0.07,
+    "Build in-house": 0.024
+  },
+  "cv_macro_f1_5fold": {
+    "Majority class": {
+      "mean": 0.1112,
+      "std": 0.0001
+    },
+    "Logistic regression": {
+      "mean": 0.6052,
+      "std": 0.0233
+    },
+    "Random forest": {
+      "mean": 0.6608,
+      "std": 0.023
+    },
+    "XGBoost": {
+      "mean": 0.6749,
+      "std": 0.0302
+    }
+  },
+  "test": {
+    "Majority class": {
+      "accuracy": 0.3847,
+      "balanced_accuracy": 0.2,
+      "macro_f1": 0.1111,
+      "log_loss": 1.2955
+    },
+    "Logistic regression": {
+      "accuracy": 0.702,
+      "balanced_accuracy": 0.6822,
+      "macro_f1": 0.615,
+      "log_loss": 0.7663
+    },
+    "Random forest": {
+      "accuracy": 0.7447,
+      "balanced_accuracy": 0.6878,
+      "macro_f1": 0.6798,
+      "log_loss": 0.7136
+    },
+    "XGBoost": {
+      "accuracy": 0.7527,
+      "balanced_accuracy": 0.7174,
+      "macro_f1": 0.7014,
+      "log_loss": 0.6813
+    }
+  },
+  "rubric_ceiling_test": {
+    "accuracy": 0.7733,
+    "macro_f1": 0.7406
+  },
+  "label_noise_sensitivity": [
+    {
+      "label_noise": 0.0,
+      "macro_f1": 0.7195
+    },
+    {
+      "label_noise": 0.08,
+      "macro_f1": 0.7014
+    },
+    {
+      "label_noise": 0.15,
+      "macro_f1": 0.6385
+    },
+    {
+      "label_noise": 0.25,
+      "macro_f1": 0.5363
+    }
+  ],
+  "per_class_f1": {
+    "Foundations first": 0.8247,
+    "Automation & analytics": 0.7264,
+    "Buy vendor AI": 0.7506,
+    "Partner pilot": 0.5471,
+    "Build in-house": 0.6582
+  },
+  "confusion_matrix": [
+    [
+      475,
+      79,
+      4,
+      2,
+      0
+    ],
+    [
+      109,
+      397,
+      41,
+      30,
+      0
+    ],
+    [
+      5,
+      28,
+      170,
+      14,
+      3
+    ],
+    [
+      3,
+      12,
+      17,
+      61,
+      13
+    ],
+    [
+      0,
+      0,
+      1,
+      10,
+      26
+    ]
+  ],
+  "mean_abs_shap_top": {
+    "lis_maturity": 0.4939,
+    "digitized_pct": 0.3,
+    "data_quality": 0.2783,
+    "has_api": 0.2462,
+    "has_data_team": 0.2231,
+    "it_budget_pct": 0.2106,
+    "leadership_support": 0.1876,
+    "annual_tests_k": 0.1544
+  },
+  "encoded_columns": 24
+}
